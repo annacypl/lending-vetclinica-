@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MEOW - Ветеринарная клиника</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kablammo&family=Montserrat+Alternates:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/main.css">
+</head>
+<body>
+
+  <div class="page-wrapper">
+    <div class="page-bg"></div>
+
+    <header class="header">
+      <div class="container header__inner">
+        <a href="#" class="logo">
+          <div class="logo-icon"></div>
+        </a>
+        
+        <nav class="nav">
+          <a href="#about">о нас</a>
+          <a href="#services">услуги и цены</a>
+          <a href="#contacts">контакты</a>
+        </nav>
+        
+        <div class="social">
+          <a href="https://vk.com" target="_blank" class="social__link" aria-label="ВКонтакте">
+            <img src="./images/v7_20.png" alt="ВКонтакте" class="social__icon">
+          </a>
+          <a href="https://t.me" target="_blank" class="social__link" aria-label="Telegram">
+            <img src="./images/v7_19.png" alt="Telegram" class="social__icon">
+          </a>
+        </div>
+
+        <button class="burger-btn" aria-label="Открыть меню">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero__bg">
+          <img class="cat_paws" src="./images/v4_6.png" alt="лапки">
+          <img class="cat_paws1" src="./images/v4_6.png" alt="лапки">
+        </div>
+        
+        <div class="container hero__inner">
+          <div class="hero__titles">
+            <h1 class="hero__title">
+              круглосуточная ветеринарная клиника
+              <span class="hero__title-accent">MEOW</span>
+            </h1>
+            <p class="hero__text">
+              Ваш питомец заслуживает самого лучшего ухода. И мы готовы это обеспечить.
+            </p>
+          </div>
+          
+          <img class="cat" src="./images/v12_36.png" alt="Серый кот">
+          
+          <div class="hero__button-wrapper">
+            <a href="#contacts" class="button">записаться на приём</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="about" id="about">
+        <img class="cat_paws3" src="./images/v4_6.png" alt="лапки">
+        <img class="cat_paws4" src="./images/v4_6.png" alt="лапки">
+        <div class="about__bg"></div>
+        <div class="container">
+          <div class="about__content">
+            <h2 class="about__title">О НАС</h2>
+            <div class="about__description">
+              <span class="desc-bold">Ветеринарная клиника <span class="highlight">MEOW</span></span>
+              <span class="desc-regular">— это команда опытных специалистов, готовых оказать квалифицированную помощь вашему четвероногому другу.</span>
+            </div>
+            <div class="about__stats">
+              <div class="about__stat-900">
+                <span class="stat-900__number">900+</span>
+                <span class="stat-900__label">счастливых хвостиков</span>
+              </div>
+              <div class="about__stat-3years">
+                <span class="stat-3years__number">3 года</span>
+                <span class="stat-3years__label">успешной работы</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="services" id="services">
+        <div class="services__bg"></div>
+        <img class="cat_paws5" src="./images/v4_6.png" alt="лапки">
+        <img class="cat_paws6" src="./images/v4_6.png" alt="лапки">
+        <div class="container">
+          <h2 class="services__title">НАШИ УСЛУГИ</h2>
+          <div class="services__grid">
+            <div class="service-card service-card--tall">
+              <div class="service-card__icon"></div>
+              <h3 class="service-card__title">Лабораторная диагностика</h3>
+              <ul class="service-card__list">
+                <li>· биохимический анализ крови</li>
+                <li>· общий анализ крови</li>
+                <li>· гормональные исследования</li>
+              </ul>
+            </div>
+            <div class="service-card">
+              <div class="service-card__icon"></div>
+              <h3 class="service-card__title">Терапия</h3>
+              <ul class="service-card__list">
+                <li>· акушерство</li>
+                <li>· кардиология</li>
+                <li>· офтальмология</li>
+                <li>· стоматологические услуги</li>
+              </ul>
+            </div>
+            <div class="service-card">
+              <div class="service-card__icon"></div>
+              <h3 class="service-card__title">Хирургия</h3>
+              <ul class="service-card__list">
+                <li>· плановые операции</li>
+                <li>· травматология</li>
+              </ul>
+            </div>
+            <div class="service-card">
+              <div class="service-card__icon"></div>
+              <h3 class="service-card__title">Профилактика</h3>
+              <ul class="service-card__list">
+                <li>· вакцинация</li>
+                <li>· обработка от паразитов</li>
+              </ul>
+            </div>
+            <div class="service-card">
+              <div class="service-card__icon"></div>
+              <h3 class="service-card__title">Выезд</h3>
+              <ul class="service-card__list">
+                <li>· выезд на дом</li>
+                <li>· экстренная помощь</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="contacts" id="contacts">
+        <img class="cat_paws7" src="./images/v4_6.png" alt="лапки">
+        <img class="cat_paws8" src="./images/v4_6.png" alt="лапки">
+        <div class="container">
+          <h2 class="contacts__title">КОНТАКТЫ</h2>
+          <div class="contacts__content">
+            <div class="contacts__info-block">
+              <p class="contacts__text">Адрес: ул. Кошачья, 12, рядом с парком</p>
+              <p class="contacts__text">Телефон: +7 (900) 123-45-67</p>
+              <p class="contacts__text">Email: hello@murcoffee.ru</p>
+              <p class="contacts__text">Режим работы: ежедневно с 9:00 до 21:00</p>
+              <div class="contacts__social">
+                <a href="https://vk.com" target="_blank" class="contacts__link" aria-label="ВКонтакте">
+                  <img src="./images/v7_20.png" alt="ВКонтакте" class="contacts__icon">
+                </a>
+                <a href="https://t.me" target="_blank" class="contacts__link" aria-label="Telegram">
+                  <img src="./images/v7_19.png" alt="Telegram" class="contacts__icon">
+                </a>
+              </div>
+            </div>
+            <div class="contacts__map-wrapper">
+              <iframe 
+                src="https://yandex.ru/map-widget/v1/?um=constructor%3A..." 
+                width="100%" 
+                height="400" 
+                frameborder="0"
+                style="border: none;">
+              </iframe>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <div class="container footer__inner">
+          <div class="footer__left">
+            <div class="footer__logo">MEOW</div>
+            <div class="footer__socials">
+              <a href="https://vk.com" target="_blank" class="footer__link" aria-label="ВКонтакте">
+                <img src="./images/v7_20.png" alt="ВКонтакте" class="footer__icon">
+              </a>
+              <a href="https://t.me" target="_blank" class="footer__link" aria-label="Telegram">
+                <img src="./images/v7_19.png" alt="Telegram" class="footer__icon">
+              </a>
+            </div>
+            <div class="footer__docs">
+              <a href="#" class="footer__doc">политика конфиденциальности</a>
+              <a href="#" class="footer__doc">правила оказания услуг</a>
+            </div>
+          </div>
+          <div class="footer__right">
+            <a href="tel:+79999999999" class="footer__phone">+7 999 999 99 99</a>
+            <nav class="footer__nav">
+              <div class="footer__nav-col">
+                <a href="#services" class="footer__nav-link">услуги</a>
+                <a href="#about" class="footer__nav-link">о нас</a>
+              </div>
+              <div class="footer__nav-col">
+                <a href="#contacts" class="footer__nav-link">контакты</a>
+              </div>
+            </nav>
+          </div>
+        </div>
+      </footer>
+    </main>
+  </div>
+
+  <script src="./js/main.js"></script>
+</body>
+</html>
